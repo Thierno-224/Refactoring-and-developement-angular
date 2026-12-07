@@ -1,0 +1,10 @@
+name: olympic-game
+
+services:
+  frontend:
+    build: .
+    image: olympic-games:1.0.0
+    ports:
+      - "127.0.0.1:4200:80"
+
+

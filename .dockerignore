@@ -1,0 +1,30 @@
+# Dépendances
+node_modules/
+
+# Compilation et cache Angular
+dist/
+.angular/
+
+# Rapports de tests
+coverage/
+
+# Git
+.git/
+.gitignore
+
+# IDE et éditeurs
+.idea/
+.vscode/
+
+# Variables d'environnement
+.env
+.env.*
+
+# Fichiers système
+.DS_Store
+
+# Logs
+*.log
+
+# Documentation
+*.md
