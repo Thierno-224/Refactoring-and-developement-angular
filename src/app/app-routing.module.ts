@@ -1,17 +1,17 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { DashboardPage } from './pages/dashboard-page/dashboard-page';
+import { DashboardPageComponent } from './pages/dashboard-page/dashboard-page-component';
 import { NotFoundComponent } from './pages/not-found/not-found.component';
-import { CountryDetailPage } from "./pages/country-detail-page/country-detail-page";
+import { CountryDetailPageComponent } from "./pages/country-detail-page/country-detail-page-component";
 
 const routes: Routes = [
   {
     path: '',
-    component: DashboardPage,
+    component: DashboardPageComponent,
   },
   {
     path : 'country/:identifier',
-    component : CountryDetailPage
+    component : CountryDetailPageComponent
   },
 
   {

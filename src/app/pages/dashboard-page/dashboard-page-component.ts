@@ -2,13 +2,20 @@ import {Component, DestroyRef, inject, OnInit} from '@angular/core';
 import {DataService} from '../../services/data.service';
 import {Stat} from "../../models/olympic-models";
 import {takeUntilDestroyed} from "@angular/core/rxjs-interop";
+import {HeaderComponent} from "../../components/header-component/header-component";
+import {MedalChartComponent} from "../../components/medal-chart/medal-chart.component";
 
 @Component({
   selector: 'app-dashboard-page',
-  templateUrl: './dashboard-page.html',
-  styleUrls: ['./dashboard-page.scss'],
+  templateUrl: './dashboard-page-component.html',
+  styleUrls: ['./dashboard-page-component.scss'],
+  imports: [
+    HeaderComponent,
+    MedalChartComponent
+  ],
+  standalone: true
 })
-export class DashboardPage implements OnInit {
+export class DashboardPageComponent implements OnInit {
   private dataService = inject(DataService);
   private destroyRef = inject(DestroyRef);
 

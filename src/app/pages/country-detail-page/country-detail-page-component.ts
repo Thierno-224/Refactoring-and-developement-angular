@@ -1,15 +1,23 @@
 import {Component, DestroyRef, inject, OnInit} from '@angular/core';
-import {ActivatedRoute, Router} from '@angular/router';
+import {ActivatedRoute, Router, RouterLink} from '@angular/router';
 import {DataService} from '../../services/data.service';
 import {Stat} from "../../models/olympic-models";
 import {takeUntilDestroyed} from "@angular/core/rxjs-interop";
+import {HeaderComponent} from "../../components/header-component/header-component";
+import {CountryChartComponent} from "../../components/country-chart/country-chart.component";
 
 @Component({
   selector: 'app-country-detail-page',
   templateUrl: './country-detail-page.html',
+  standalone: true,
+  imports: [
+    HeaderComponent,
+    CountryChartComponent,
+    RouterLink
+  ],
   styleUrls: ['./country-detail-page.scss']
 })
-export class CountryDetailPage implements OnInit {
+export class CountryDetailPageComponent implements OnInit {
   private activatedRoute = inject(ActivatedRoute);
   private router = inject(Router);
   private dataService = inject(DataService);
